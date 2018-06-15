@@ -36,6 +36,8 @@ NELL(Never Ending Language Learner)
 http://rtw.ml.cmu.edu/rtw/
 https://www.cmu.edu/homepage/computing/2010/fall/nell-computer-that-learns.shtml
 
+Cognitive Companions
+http://www.qrg.northwestern.edu/ideas/companions-idea.htm
 
 https://en.m.wikipedia.org/wiki/Conceptual_dependency_theory
 
