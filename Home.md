@@ -33,6 +33,7 @@ Prior Probabilities and Transformation Groups
 http://bayes.wustl.edu/etj/articles/groups.pdf
 
 NELL(Never Ending Language Learner)
+http://rtw.ml.cmu.edu/rtw/
 https://www.cmu.edu/homepage/computing/2010/fall/nell-computer-that-learns.shtml
 
 
