@@ -1,0 +1,1 @@
+IBM recently announced a system that can debate. Syntopic Debater should be able to take on the persona of any one of the 74 authors whose written works are part of the Great Books of the Western World series. Syntopic Debater should be able to wear a white hat, a yellow hat and a black hat or do a CoRT (Cognitive Research Trust) PMI  (Plus, Minus, Interesting) on a given topic.
