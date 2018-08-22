@@ -20,10 +20,10 @@ http://www.thegreatideas.org/index.html
 
 https://experiencinginformation.com/2008/09/16/syntopicon/
 
-See also [Noet(TM)]
+See also [Noet(TM)](https://noet.com/)
 https://noet.com/
 
-Noet(TM) YouTube 
+Noet(TM) YouTube Channel 
 https://www.youtube.com/user/NoetSoftware
 
 Introduction to The Great Books of the Western World
