@@ -2,8 +2,14 @@ This initial iteration will be based on the first edition of the 54 volume Great
   There are 102 Great Ideas, 2987 topics, 74 authors and 443 written works. 
 1) Locate online versions of the written works. One of the problems with this is that the online versions have author divisions/page numbering that differs from that of the GBWW series. In later iterations, the search agent will find relevant quotes by itself but some method may be needed to locate the GBWW references in online books or different publications. E.g. PLATO: Lysis 14a-25a,c vs. http://www.gutenberg.org/files/1579/1579-h/1579-h.htm or http://classics.mit.edu/Plato/lysis.html or http://data.perseus.org/citations/urn:cts:greekLit:tlg0059.tlg020.perseus-eng1:203a 
 
- NOTE: More than one company has already hyperlinked the references and quotes.
+2) The quotes and/or most of the books could be canned in a NOSQL DB such as Mongo.
 
+3) In later iterations, only a language neutral conceptual representation will be stored for each book. 
+
+ **NOTE: More than one company has already hyperlinked the references and quotes.**
+So this programming project is an educational endeavour.
+
+Britannica Digital Edition of The Great Books of the Western World
 http://m.marketwired.com/press-release/britannica-brings-great-books-to-e-book-format-1255452.htm
 
 "The product also contains a complete set of hypertext links between the Syntopicon, the two-volume idea index to the Great Books, and the places in the main text that the Syntopicon entries refer to."
@@ -14,15 +20,20 @@ http://www.thegreatideas.org/index.html
 
 https://experiencinginformation.com/2008/09/16/syntopicon/
 
-See also Noet(TM)
+See also [Noet(TM)]
+https://noet.com/
+
+Noet(TM) YouTube 
+https://www.youtube.com/user/NoetSoftware
+
 Introduction to The Great Books of the Western World
 https://youtu.be/2d6b5cwUIfo
 
+Introducing Noet: Research App for the Classics
+https://www.youtube.com/watch?v=08DMfJDbqn8
 
-2) The quotes and/or most of the books could be canned in a NOSQL DB such as Mongo.
-
-3) In later iterations, only a language neutral conceptual representation will be stored for each book. 
-
+Study Smarter with the Noet Desktop App
+https://www.youtube.com/watch?v=Lk4XqkU5QbI
 =============
 Dictionary of the History of Ideas
 
