@@ -35,6 +35,17 @@ https://www.youtube.com/watch?v=08DMfJDbqn8
 Study Smarter with the Noet Desktop App
 https://www.youtube.com/watch?v=Lk4XqkU5QbI
 =============
+Additional Literature Search
+
+Exploring a Digital Library through Key Ideas
+by Bill N. Schilit and Okan Kolak (2008?)
+Google Research
+1600 Amphitheatre Parkway,Mountain View, CA 95054
+{schilit,okan}@google.com 
+
+(PDF) Exploring a Digital Library through Key Ideas. Available from: https://www.researchgate.net/publication/259192642_Exploring_a_Digital_Library_through_Key_Ideas
+
+-----------------------------------------------------------------------------
 Dictionary of the History of Ideas
 
 http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaBook/tei/DicHist1.xml;chunk.id=d3;toc.depth=100;brand=default
