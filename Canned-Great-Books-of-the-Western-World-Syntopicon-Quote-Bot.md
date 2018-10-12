@@ -45,6 +45,9 @@ Google Research
 
 (PDF) Exploring a Digital Library through Key Ideas. Available from: https://www.researchgate.net/publication/259192642_Exploring_a_Digital_Library_through_Key_Ideas
 
+Kolak, Okan and Bill N. Schilit. “Generating links by mining quotations.” Hypertext (2008).
+
+Crane, Gregory R., David A. Smith and Clifford E. Wulfman. “Building a hypertextual digital library in the humanities: a case study on London.” JCDL (2001).
 -----------------------------------------------------------------------------
 Dictionary of the History of Ideas
 
