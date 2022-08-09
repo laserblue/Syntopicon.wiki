@@ -1,6 +1,7 @@
 Welcome to the Syntopicon wiki!
 The first iteration of this fork will be nothing more than a canned quote bot for the corpus known as "The Great Books of the Western World" series. Later iterations will involve incrementally automating syntopicon creation for any corpus or written/text work/document.
  
+Mr. John Trecker's Syntopicon client, Mortimer: https://mortimer.vercel.app/
 
 Conceptual Modeling
  https://semioticon.com/semiotix/2015/11/conceptual-modeling-in-physics-mathematics-and-cognitive-science/comment-page-1/
