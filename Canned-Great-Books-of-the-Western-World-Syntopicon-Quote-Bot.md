@@ -7,7 +7,8 @@ This initial iteration will be based on the first edition of the 54 volume Great
 3) In later iterations, only a language neutral conceptual representation will be stored for each book. 
 
  **NOTE: More than one company has already hyperlinked the references and quotes.**
-So this programming project is an educational endeavour.
+So this programming project is an educational endeavour. 
+See Mr. Trecker's Syntopicon client Mortimer: https://mortimer.vercel.app/
 
 Britannica Digital Edition of The Great Books of the Western World
 http://m.marketwired.com/press-release/britannica-brings-great-books-to-e-book-format-1255452.htm
